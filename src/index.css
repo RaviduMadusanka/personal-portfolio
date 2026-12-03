@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#00061a] text-slate-100 overflow-x-hidden;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000412;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #0a2560;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0077cc;
+}
+
+/* Unified Frosted Glassmorphism matching Hero theme */
+.glass-card {
+  background: rgba(2, 14, 44, 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(0, 210, 255, 0.14);
+  box-shadow: 0 12px 30px -10px rgba(0, 0, 0, 0.6);
+}
+
+.glass-card-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card-hover:hover {
+  border-color: rgba(0, 210, 255, 0.45);
+  transform: translateY(-3px);
+  box-shadow: 0 16px 36px -8px rgba(0, 162, 255, 0.3);
+}
+
+.glow-gradient {
+  background: radial-gradient(circle at 50% 50%, rgba(0, 180, 255, 0.18) 0%, transparent 65%);
+}
+
